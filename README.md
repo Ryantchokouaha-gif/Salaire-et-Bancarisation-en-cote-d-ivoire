@@ -3,11 +3,6 @@
 > **Le salaire influence-t-il le fait d'être bancarisé ?**  
 > Analyse économétrique à partir des données EHCVM 2021–2022
 
-[![Langage](https://img.shields.io/badge/langage-R-276DC3?logo=r)](https://www.r-project.org/)
-[![Données](https://img.shields.io/badge/données-EHCVM%202021--2022-green)](https://www.worldbank.org/en/programs/lsms/initiatives/lsms-ISA/EHCVM)
-[![Niveau](https://img.shields.io/badge/niveau-Master%201%20Éco.%20Appliquée-blue)](https://u-paris.fr)
-[![Université](https://img.shields.io/badge/université-Paris%20Cité-red)](https://u-paris.fr)
-
 ---
 
 ## 📋 Description
